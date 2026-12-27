@@ -1,0 +1,6 @@
+carrier,rate_type,divisor_in_lb,divisor_cm_kg,rule,source_url,date_checked
+UPS,Daily Rates,139,5000,Round each side up to a whole inch,https://www.ups.com/us/en/support/shipping-support/shipping-dimensions-weight,2026-12-27
+UPS,Retail Rates,166,,Round each side up to a whole inch,https://www.ups.com/us/en/support/shipping-support/shipping-dimensions-weight,2026-12-27
+FedEx,"US, Puerto Rico, international",139,5000,Billable weight is the higher of actual and dimensional,https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html,2026-12-27
+USPS,since 2026-07-12,139,,"Only for parcels over 1,728 cubic inches; round each side up",https://pe.usps.com/text/dmm300/123.htm,2026-12-27
+DHL Express,standard,139,5000,Billable weight is the higher of actual and dimensional,https://dct.dhl.com/help,2026-12-27
